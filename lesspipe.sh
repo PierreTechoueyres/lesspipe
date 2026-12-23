@@ -920,7 +920,7 @@ isxmq () {
 	[[ $XMQ_THEME == dark ]] && colarg="--bg=dark" || colarg="--bg=light";
 	[[ $COLOR == *always ]] || colarg="--bg=mono"
 	msg "xmq output, append :$2 to the filename to see the (colored) contents"
-	xmq "$1" render-terminal "$colarg"
+	xmq "$1" :render-terminal "$colarg"
 }
 
 isdtb () {
