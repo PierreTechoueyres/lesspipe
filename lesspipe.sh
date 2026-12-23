@@ -660,6 +660,8 @@ isfinal () {
 			has_cmd odt2txt && cmd=(istemp odt2txt "$1") ;;
 		ipynb|epub)
 			has_cmd pandoc && cmd=(pandoc -f "$x" -t plain "$1") ;;
+		markdown)
+			has_cmd pandoc && cmd=(pandoc -f "$x" -t plain --wrap=preserve "$1") ;;
 		troff)
 			fext=$(fileext "$1")
 			macro=andoc
